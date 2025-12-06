@@ -1,0 +1,6 @@
+- silahkan buat file dengan notepad, simpak ke direktori / folder
+belajar git yang sudah dibuat
+-simpan dengan nama file bebas
+- isikan 2 kalimat yang menggambarkan apa yg dipelajarai hari ini
+- jangan lupa simpan
+- Contoh	: Enjoying every last bit of knowledge thats pouring down endless possibility through out heavens and earth
